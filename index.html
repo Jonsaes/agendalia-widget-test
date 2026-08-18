@@ -9,14 +9,23 @@
 <body style="font-family:system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 16px;color:#222">
   <h1>Web de un tercero (prueba del widget)</h1>
   <p>Esta página vive en <strong>jonsaes.github.io</strong>, un origen distinto al de la agenda.
-     Debajo debería aparecer el formulario de reserva <em>solo</em> si este origen está en
-     «webs autorizadas» de <code>/settings/branding</code>. Si está en blanco o dice
-     «se ha rechazado la conexión», es la CSP <code>frame-ancestors</code> haciendo su trabajo.</p>
+     Los iframes solo cargan si este origen está en «webs autorizadas» de <code>/settings/branding</code>.
+     Idioma y tema los decide esta página (la URL del <code>src</code>), no el visitante.</p>
+
+  <h2>1. Castellano · tema del visitante</h2>
   <iframe src="https://agenda-automatica-seven.vercel.app/book/embed"
           title="Reserva de citas"
-          sandbox="allow-scripts allow-forms allow-same-origin allow-popups"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-downloads"
+          allow="clipboard-write"
           style="width:100%;min-height:720px;border:0;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12)"
           loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <p style="margin-top:24px;font-size:14px;color:#666">Versión en catalán: cambia el <code>src</code> a <code>/ca/book/embed</code>.</p>
+
+  <h2 style="margin-top:48px">2. Català · tema oscuro forzado</h2>
+  <iframe src="https://agenda-automatica-seven.vercel.app/ca/book/embed?theme=dark"
+          title="Reserva de cites"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-downloads"
+          allow="clipboard-write"
+          style="width:100%;min-height:720px;border:0;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12)"
+          loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </body>
 </html>
