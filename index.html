@@ -39,6 +39,19 @@
   </div>
   <p class="src">src actual: <code id="src"></code></p>
 
+  <details style="margin-top:12px">
+    <summary style="cursor:pointer; font-size:14px;">Qué probar desde aquí (origen de terceros)</summary>
+    <ul style="font-size:14px; line-height:1.6; margin-top:8px;">
+      <li><strong>Reserva completa</strong> en castellano y en catalán (los conmutadores de arriba, como haría un CMS).</li>
+      <li><strong>Tema</strong>: claro, oscuro y automático — el widget debe ir a la par que esta página.</li>
+      <li><strong>Atención directa</strong>: con un teléfono marcado en la ficha, al enviar el formulario el widget
+          debe decir lo MISMO que el bot de WhatsApp («Hola 👋 En … te atendemos personalmente: llámanos al … o espera,
+          que nos ponemos en contacto contigo. Hemos avisado a tu gestor.») — una promesa, una sola voz en todos los canales.</li>
+      <li><strong>Origen autorizado</strong>: si este dominio se quita de «webs autorizadas» en <code>/settings/branding</code>,
+          el widget debe negarse a cargar aquí.</li>
+    </ul>
+  </details>
+
   <iframe id="widget"
           title="Reserva de citas"
           sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-downloads"
